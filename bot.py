@@ -2,7 +2,7 @@ from telegram import Update
 from telegram.ext import Updater, CommandHandler, CallbackContext
 import json, os
 
-TOKEN = "8003099138:AAEWndP7pPhKMAVJKIUR3MMnKjKNeSivrXI"
+TOKEN = os.environ.get("BOT_TOKEN")
 CHANNEL = "@smartsaverhub19"
 REQUIRED_REF = 5
 
